@@ -1,0 +1,24 @@
+{
+  "name": "vat-tu-nong-nghiep",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huutaiit/vattunongnghiep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/huutaiit/vattunongnghiep/issues"
+  },
+  "homepage": "https://github.com/huutaiit/vattunongnghiep#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "eps-workflow": "file:../../AIThucChien/eps-workflow"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "login": {
+    "title": "System Login",
+    "subtitle": "Agricultural Supplies",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Login",
+    "usernameRequired": "Please enter your username",
+    "passwordRequired": "Please enter your password",
+    "loginSuccess": "Login successful",
+    "loginError": "Login failed. Please check your credentials",
+    "networkError": "Network error. Please try again",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "submit": "Submit",
+    "cancel": "Cancel"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to the Agricultural Supplies Management System",
+    "kpi": {
+      "revenue": "Today's Revenue",
+      "orders": "New Orders",
+      "inventory": "Inventory Items",
+      "customers": "New Customers"
+    },
+    "chart": {
+      "placeholder": "Revenue Chart"
+    },
+    "recentOrders": "Recent Orders",
+    "recentActivity": "Recent Activity"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "blog": "Blog",
+    "statistics": "Statistics",
+    "settings": "Settings",
+    "accounts": "Accounts",
+    "system": "System",
+    "management": "Management"
+  },
+  "header": {
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "footer": {
+    "copyright": "© 2026 Agricultural Supplies"
+  }
+}

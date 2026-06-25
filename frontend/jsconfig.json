@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "@presentation/*": ["./src/presentation/*"],
+      "@core/*": ["./src/core/*"]
+    }
+  }
+}

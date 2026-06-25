@@ -1,0 +1,1 @@
+export { AdminDashboardPage as default } from '@presentation/ui/modules/admin-dashboard';

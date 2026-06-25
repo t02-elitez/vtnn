@@ -1,0 +1,57 @@
+{
+  "login": {
+    "title": "Đăng nhập hệ thống",
+    "subtitle": "Vật tư nông nghiệp",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "loginButton": "Đăng nhập",
+    "usernameRequired": "Vui lòng nhập tên đăng nhập",
+    "passwordRequired": "Vui lòng nhập mật khẩu",
+    "loginSuccess": "Đăng nhập thành công",
+    "loginError": "Đăng nhập thất bại. Vui lòng kiểm tra lại thông tin",
+    "networkError": "Lỗi kết nối mạng. Vui lòng thử lại",
+    "rememberMe": "Ghi nhớ đăng nhập",
+    "forgotPassword": "Quên mật khẩu?"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Lỗi",
+    "success": "Thành công",
+    "submit": "Gửi",
+    "cancel": "Hủy"
+  },
+  "dashboard": {
+    "title": "Bảng điều khiển",
+    "welcome": "Chào mừng đến với hệ thống quản lý vật tư nông nghiệp",
+    "kpi": {
+      "revenue": "Doanh thu hôm nay",
+      "orders": "Đơn hàng mới",
+      "inventory": "Sản phẩm tồn kho",
+      "customers": "Khách hàng mới"
+    },
+    "chart": {
+      "placeholder": "Biểu đồ doanh thu"
+    },
+    "recentOrders": "Đơn hàng gần đây",
+    "recentActivity": "Hoạt động gần đây"
+  },
+  "menu": {
+    "dashboard": "Bảng điều khiển",
+    "products": "Sản phẩm",
+    "orders": "Đơn hàng",
+    "blog": "Bài viết",
+    "statistics": "Thống kê",
+    "settings": "Cài đặt",
+    "accounts": "Tài khoản",
+    "system": "Hệ thống",
+    "management": "Quản lý"
+  },
+  "header": {
+    "notifications": "Thông báo",
+    "profile": "Hồ sơ",
+    "logout": "Đăng xuất"
+  },
+  "footer": {
+    "copyright": "© 2026 Vật tư nông nghiệp"
+  }
+}
